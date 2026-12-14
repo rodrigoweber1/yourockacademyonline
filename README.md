@@ -1,3 +1,3 @@
 # You Rock Academy Online
 
-El curso. La aplicación está en `/alumnos/`.
+Página del curso en la raíz; la aplicación está en `/alumnos/`.
