@@ -2346,6 +2346,18 @@ html body.stage[data-wide="MenoresAv"] #app :is([data-seg],[role="group"][style*
 html body.stage[data-wide="Modos"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span,
 html body.stage[data-wide="Sistema32"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span,
 html body.stage[data-wide="ManoDerecha"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span{color:inherit!important}
+/* Herramienta 09 Buscador de acordes: la nota elegida es ficha amarilla (el interruptor vertical/horizontal ya lo era) */
+html body.stage[data-wide="Buscador"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain){background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important}
+html body.stage[data-wide="Buscador"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button{background:var(--st-floor2)!important;border:1px solid var(--st-rule)!important;color:var(--st-ink)!important;box-shadow:none!important}
+html body.stage[data-wide="Buscador"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button span{color:inherit!important}
+html body.stage[data-wide="Buscador"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"]{background:var(--st-floor)!important;border-color:var(--st-yellow,#FFC400)!important;color:var(--st-yellow,#FFC400)!important;box-shadow:none!important}
+html body.stage[data-wide="Buscador"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span{color:inherit!important}
+/* Herramienta 13 Escalas en 5 posiciones: Sistema en fichas amarillas */
+html body.stage[data-wide="Posiciones"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain){background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;gap:8px!important}
+html body.stage[data-wide="Posiciones"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button{background:var(--st-floor2)!important;border:1px solid var(--st-rule)!important;color:var(--st-ink)!important;box-shadow:none!important}
+html body.stage[data-wide="Posiciones"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button span{color:inherit!important}
+html body.stage[data-wide="Posiciones"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"]{background:var(--st-floor)!important;border-color:var(--st-yellow,#FFC400)!important;color:var(--st-yellow,#FFC400)!important;box-shadow:none!important}
+html body.stage[data-wide="Posiciones"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span{color:inherit!important}
 /* Herramienta 18 Pizarra: Entrada, Clave, Compases y Compás igual */
 html body.stage[data-wide="Pizarra"] #app #piz-root .piz-seg{background:transparent!important;padding:0!important;gap:8px!important;border-radius:0!important}
 html body.stage[data-wide="Pizarra"] #app #piz-root button.piz-s{background:var(--st-floor2)!important;border:1px solid var(--st-rule)!important;color:var(--st-ink)!important}
@@ -35745,8 +35757,8 @@ html body.stage[data-wide="ImproEj"] #app#app main>[data-im="pos1"],html body.st
   }
   // build stamp at the foot of the home, so it is easy to tell which copy of the app a phone is really running
   // BUILD_ID must match version.json (published next to this file): when they differ, the app offers an update
-  var BUILD = '4 ene 2027 · 02:00';
-  var BUILD_ID = '2027-01-04T02:00';
+  var BUILD = '4 ene 2027 · 02:30';
+  var BUILD_ID = '2027-01-04T02:30';
   function checkNew() {
     try {
       fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
