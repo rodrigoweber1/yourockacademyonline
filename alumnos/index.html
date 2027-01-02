@@ -2320,6 +2320,36 @@ body.stage #app [data-seg][data-seg][data-seg] button span{color:inherit!importa
 body.stage #app #sf-root [data-seg][data-seg][data-seg]{display:flex!important;gap:8px!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;flex-wrap:wrap}
 body.stage #app #sf-root [data-seg][data-seg][data-seg] button{flex:0 1 auto;min-width:0;min-height:44px;padding:8px 18px!important;background:var(--st-floor2)!important;border:1px solid var(--st-rule)!important;color:var(--st-ink)!important;border-radius:999px!important;box-shadow:none!important;font-weight:600!important}
 body.stage #app #sf-root [data-seg][data-seg][data-seg] button[aria-pressed="true"]{background:var(--st-floor)!important;border-color:var(--st-yellow,#FFC400)!important;color:var(--st-yellow,#FFC400)!important;box-shadow:none!important}
+/* Herramientas 14, 15, 17, 23, 27: los grupos de 2-4 opciones son fichas (amarillo = elegido), no segmentados rojos */
+html body.stage[data-wide="Braco"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain),
+html body.stage[data-wide="MenoresAv"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain),
+html body.stage[data-wide="Modos"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain),
+html body.stage[data-wide="Sistema32"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain),
+html body.stage[data-wide="ManoDerecha"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain){background:transparent!important;border:0!important;box-shadow:none!important;padding:0!important;gap:8px!important}
+html body.stage[data-wide="Braco"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button,
+html body.stage[data-wide="MenoresAv"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button,
+html body.stage[data-wide="Modos"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button,
+html body.stage[data-wide="Sistema32"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button,
+html body.stage[data-wide="ManoDerecha"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button{background:var(--st-floor2)!important;border:1px solid var(--st-rule)!important;color:var(--st-ink)!important;box-shadow:none!important}
+html body.stage[data-wide="Braco"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button span,
+html body.stage[data-wide="MenoresAv"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button span,
+html body.stage[data-wide="Modos"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button span,
+html body.stage[data-wide="Sistema32"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button span,
+html body.stage[data-wide="ManoDerecha"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button span{color:inherit!important}
+html body.stage[data-wide="Braco"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"],
+html body.stage[data-wide="MenoresAv"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"],
+html body.stage[data-wide="Modos"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"],
+html body.stage[data-wide="Sistema32"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"],
+html body.stage[data-wide="ManoDerecha"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"]{background:var(--st-floor)!important;border-color:var(--st-yellow,#FFC400)!important;color:var(--st-yellow,#FFC400)!important;box-shadow:none!important}
+html body.stage[data-wide="Braco"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span,
+html body.stage[data-wide="MenoresAv"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span,
+html body.stage[data-wide="Modos"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span,
+html body.stage[data-wide="Sistema32"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span,
+html body.stage[data-wide="ManoDerecha"] #app :is([data-seg],[role="group"][style*="display: flex"]):not(.stg-answers):not(.stg-plain) button[aria-pressed="true"] span{color:inherit!important}
+/* Herramienta 18 Pizarra: Entrada, Clave, Compases y Compás igual */
+html body.stage[data-wide="Pizarra"] #app #piz-root .piz-seg{background:transparent!important;padding:0!important;gap:8px!important;border-radius:0!important}
+html body.stage[data-wide="Pizarra"] #app #piz-root button.piz-s{background:var(--st-floor2)!important;border:1px solid var(--st-rule)!important;color:var(--st-ink)!important}
+html body.stage[data-wide="Pizarra"] #app #piz-root button.piz-s[aria-pressed="true"]{background:var(--st-floor)!important;border:1px solid var(--st-yellow,#FFC400)!important;color:var(--st-yellow,#FFC400)!important}
 /* acción principal: el «Siguiente» es siempre rojo (las pantallas que se pintan aparte, como Quiz o Cambio de acordes, lo traían oscuro) */
 body.stage #app a.cta{background:var(--st-red)!important;color:#FFFFFF!important}
 /* mosaicos = radio 20, pasos = círculo, fichas de color = cápsula */
@@ -35715,8 +35745,8 @@ html body.stage[data-wide="ImproEj"] #app#app main>[data-im="pos1"],html body.st
   }
   // build stamp at the foot of the home, so it is easy to tell which copy of the app a phone is really running
   // BUILD_ID must match version.json (published next to this file): when they differ, the app offers an update
-  var BUILD = '4 ene 2027 · 01:30';
-  var BUILD_ID = '2027-01-04T01:30';
+  var BUILD = '4 ene 2027 · 02:00';
+  var BUILD_ID = '2027-01-04T02:00';
   function checkNew() {
     try {
       fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
