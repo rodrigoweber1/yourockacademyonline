@@ -2316,6 +2316,10 @@ body.stage #app [data-seg][data-seg][data-seg]{display:flex!important;gap:4px!im
 body.stage #app [data-seg][data-seg][data-seg] button{flex:1 1 0;min-width:0;background:transparent!important;border:0!important;color:var(--st-mute)!important;border-radius:999px!important;box-shadow:none!important;font-weight:600!important}
 body.stage #app [data-seg][data-seg][data-seg] button[aria-pressed="true"]{background:var(--st-red)!important;border-color:transparent!important;color:#FFFFFF!important;box-shadow:0 4px 14px rgba(227,27,35,.30)!important}
 body.stage #app [data-seg][data-seg][data-seg] button span{color:inherit!important}
+/* Buscador de escalas: Sistema y Etiquetas son fichas (amarillo = elegido), no segmentados rojos */
+body.stage #app #sf-root [data-seg][data-seg][data-seg]{display:flex!important;gap:8px!important;padding:0!important;background:transparent!important;border:0!important;border-radius:0!important;flex-wrap:wrap}
+body.stage #app #sf-root [data-seg][data-seg][data-seg] button{flex:0 1 auto;min-width:0;min-height:44px;padding:8px 18px!important;background:var(--st-floor2)!important;border:1px solid var(--st-rule)!important;color:var(--st-ink)!important;border-radius:999px!important;box-shadow:none!important;font-weight:600!important}
+body.stage #app #sf-root [data-seg][data-seg][data-seg] button[aria-pressed="true"]{background:var(--st-floor)!important;border-color:var(--st-yellow,#FFC400)!important;color:var(--st-yellow,#FFC400)!important;box-shadow:none!important}
 /* acción principal: el «Siguiente» es siempre rojo (las pantallas que se pintan aparte, como Quiz o Cambio de acordes, lo traían oscuro) */
 body.stage #app a.cta{background:var(--st-red)!important;color:#FFFFFF!important}
 /* mosaicos = radio 20, pasos = círculo, fichas de color = cápsula */
@@ -35711,8 +35715,8 @@ html body.stage[data-wide="ImproEj"] #app#app main>[data-im="pos1"],html body.st
   }
   // build stamp at the foot of the home, so it is easy to tell which copy of the app a phone is really running
   // BUILD_ID must match version.json (published next to this file): when they differ, the app offers an update
-  var BUILD = '6 ene 2027 · 06:30';
-  var BUILD_ID = '2027-01-06T06:30';
+  var BUILD = '4 ene 2027 · 01:30';
+  var BUILD_ID = '2027-01-04T01:30';
   function checkNew() {
     try {
       fetch('version.json?t=' + Date.now(), { cache: 'no-store' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (j) {
